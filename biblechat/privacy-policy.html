@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BibleChat – Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for the BibleChat iOS app." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #0f172a;
+      --muted: #475569;
+      --card: #f8fafc;
+      --link: #2563eb;
+    }
+    @media (prefers-color-scheme: dark){
+      :root { --bg:#0b1020; --fg:#e5e7eb; --muted:#94a3b8; --card:#0f172a; --link:#60a5fa; }
+    }
+    html, body { margin:0; padding:0; background:var(--bg); color:var(--fg); font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px; line-height: 1.6; }
+    header { margin-bottom: 24px; }
+    h1 { font-size: clamp(1.6rem, 2.2vw + 1.2rem, 2.4rem); margin: 0 0 8px; }
+    h2 { margin-top: 28px; font-size: 1.25rem; }
+    p, li { color: var(--fg); }
+    .card { background: var(--card); border-radius: 14px; padding: 16px 18px; }
+    .muted { color: var(--muted); }
+    a { color: var(--link); text-decoration: underline; }
+    footer { margin-top: 40px; font-size: .95rem; color: var(--muted); }
+    .kbd { font: 0.95rem ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; background: rgba(127,127,127,.15); padding: .1rem .35rem; border-radius: .35rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="muted">for <strong>BibleChat</strong> (iOS App)</p>
+      <p class="muted">Last updated: 18 October 2025</p>
+    </header>
+
+    <section class="card">
+      <p><strong>Your privacy matters.</strong> BibleChat is designed to work with <em>minimal</em> data. We do not create accounts, we do not run ads, and we do not use third‑party analytics SDKs.</p>
+    </section>
+
+    <h2>Summary</h2>
+    <ul>
+      <li><strong>No account, no tracking:</strong> We don’t collect names, emails, advertising IDs, or precise location.</li>
+      <li><strong>On‑device by default:</strong> On supported devices, AI replies are generated using Apple Intelligence on your device. Your prompts stay on your device for this processing.</li>
+      <li><strong>Fallback to a trusted provider:</strong> On devices that don’t support Apple Intelligence features used by the app, BibleChat may send your prompt to OpenAI’s API to generate a reply. See <a href="#third-parties">Third‑Party Services</a>.</li>
+      <li><strong>Chat history:</strong> Any conversation history is stored locally on your device, if the feature is enabled, and you can delete it at any time from within the app (e.g., using <span class="kbd">Clear</span> / <span class="kbd">Delete</span>).</li>
+    </ul>
+
+    <h2>Data We Collect</h2>
+    <p><strong>We intentionally seek to collect no personal data.</strong> Specifically:</p>
+    <ul>
+      <li>No registration, no profile, no social graph.</li>
+      <li>No advertising identifiers and no third‑party ad SDKs.</li>
+      <li>No background location tracking.</li>
+      <li>No external analytics SDKs. We may use Apple‑provided, privacy‑preserving diagnostics/crash reports if you’ve opted into Apple’s system‑level sharing with developers.</li>
+    </ul>
+
+    <h2>How Your Inputs Are Processed</h2>
+    <h3 id="apple-intelligence">Apple Intelligence (On‑device)</h3>
+    <p>On compatible devices and iOS versions, BibleChat requests AI completions through Apple Intelligence. Processing occurs on your device for the supported tasks. For features where Apple may use privacy‑preserving cloud processing, Apple’s <em>Private Cloud Compute</em> and related policies apply. We do not receive your prompts or outputs from this on‑device path.</p>
+
+    <h3 id="openai-fallback">OpenAI API (Fallback for non‑supported devices)</h3>
+    <p>If your device doesn’t support the Apple Intelligence features required by BibleChat, the app may use the OpenAI API to generate a response. In that case, the text you type (your “prompt”) and the generated response are transmitted to OpenAI for processing. BibleChat does not add any personal identifiers to your prompt.</p>
+    <p><strong>Tip:</strong> Avoid sharing sensitive personal information in prompts. If you do, that information will be included in the request sent to our model provider.</p>
+
+    <h2 id="third-parties">Third‑Party Services</h2>
+    <ul>
+      <li><strong>Apple</strong> — Operating system services, Apple Intelligence, crash diagnostics (if you’ve opted in). See Apple’s privacy information in your device Settings and on Apple’s website.</li>
+      <li><strong>OpenAI</strong> — AI model processing when Apple Intelligence is unavailable for the requested task. Your prompts and the model’s replies are processed by OpenAI to provide the service. Refer to OpenAI’s official documentation and privacy policy for details about API data handling and retention.</li>
+    </ul>
+
+    <h2>Data Retention</h2>
+    <ul>
+      <li><strong>On‑device:</strong> Conversation history (if enabled) resides on your device until you delete the app data or clear it within the app.</li>
+      <li><strong>OpenAI API path:</strong> Any server‑side retention is governed by OpenAI’s API policies. BibleChat does not retain server copies of your prompts or replies.</li>
+    </ul>
+
+    <h2>Security</h2>
+    <p>We use industry‑standard transport security (HTTPS/TLS) for any network requests. Because BibleChat is designed to minimize data collection, the attack surface is reduced. Still, no method of transmission or storage is perfectly secure.</p>
+
+    <h2>Your Rights</h2>
+    <p>Depending on your region (e.g., GDPR, CCPA), you may have rights to access, correct, delete, or limit the processing of your data. Because we don’t maintain user accounts or store your data on our servers, most requests can be fulfilled by deleting or resetting the app’s local data on your device. If you have questions, contact us (see below).</p>
+
+    <h2>Children’s Privacy</h2>
+    <p>BibleChat is not directed to children under 13. If you believe a child has provided personal information through the OpenAI fallback path, please contact us so we can investigate and take appropriate action.</p>
+
+    <h2>International Use</h2>
+    <p>If you use BibleChat from outside your home country, your prompts may be processed by servers located in other jurisdictions when the OpenAI API is used, subject to the provider’s infrastructure and policies.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>We may update this policy to reflect product or legal changes. We’ll revise the “Last updated” date and, where appropriate, provide in‑app notice.</p>
+
+    <h2>Contact</h2>
+    <p>Questions or requests? Email us at <a href="mailto:support@biblechat.app">support@biblechat.app</a>.</p>
+
+    <footer>
+      <p>© <span id="year"></span> BibleChat. All rights reserved.</p>
+    </footer>
+  </main>
+  
+  <script>
+    // Update footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- NOTES FOR THE DEVELOPER (remove before publishing):
+    1) Replace the contact email above with your actual support email.
+    2) If you later add analytics, ads, accounts, or cloud storage, update the relevant sections.
+    3) Consider linking to Apple and OpenAI privacy pages from your website once you have permanent URLs available.
+  -->
+</body>
+</html>
